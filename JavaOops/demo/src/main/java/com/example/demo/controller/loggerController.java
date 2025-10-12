@@ -17,7 +17,7 @@ public class loggerController {
         logger.trace("this is a trace message using logger");
         logger.debug("this is a debug message using logger");
       
-  return"pleas chek u  consoel to see the logs ";
+  return"pleas chek u  console to see the logs ";
     }
     
 
